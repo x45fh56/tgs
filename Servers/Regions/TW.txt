@@ -1,5 +1,4 @@
-vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?path=%2Fadac6223&security=none&encryption=none&type=ws#🇹🇼TW-configs
-vless://b59bcb5b-5150-4c6b-9227-681886197014@85.237.207.221:443?flow=xtls-rprx-vision&fp=random&pbk=lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs&security=reality&sid=fd2fa5e06670120b&sni=dl.google.com&type=tcp#🇹🇼TW-configs
+vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?path=%2Fadac6223&security=none&type=ws#🇹🇼TW-configs
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#🇹🇼TW-proxy_configs_tested
-vless://b59bcb5b-5150-4c6b-9227-681886197014@85.237.207.221:443?security=reality&encryption=none&pbk=lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com&sid=fd2fa5e06670120b#🇹🇼TW-v2raynplus
+vless://4778eb4d-21e3-4c19-96e5-75c838ca5921@107.149.176.137:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.17173.com&fp=chrome&pbk=k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M&sid=664f6c2dcbea3b3d&type=tcp&headerType=none#🇹🇼TW-freevpnchina
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#🇹🇼TW-v2roay
