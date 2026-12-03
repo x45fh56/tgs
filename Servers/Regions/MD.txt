@@ -1,9 +1,5 @@
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8565?security=reality&type=tcp&sni=www.mozilla.org&fp=firefox&sid=82721ffd&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0#🇲🇩MD-configs
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8564?security=reality&type=tcp&sni=www.kernel.org&fp=firefox&sid=a5e3f092&pbk=Gpdne8YtXBkJPh6lUnFJrJWTr6TKV5M4jPu6PmtMcD0#🇲🇩MD-configs
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8561?security=reality&type=tcp&sni=www.ibm.com&fp=firefox&sid=6441b4de&pbk=xvFyIg7ImBZcww1UlqQJiO4sg1j3xwymwxWKeQcXk2M#🇲🇩MD-configs
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8565?security=reality&type=tcp&sni=www.mozilla.org&fp=firefox&sid=82721ffd&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0#🇲🇩MD-base64
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8561?security=reality&type=tcp&sni=www.ibm.com&fp=firefox&sid=6441b4de&pbk=xvFyIg7ImBZcww1UlqQJiO4sg1j3xwymwxWKeQcXk2M#🇲🇩MD-base64
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8564?security=reality&type=tcp&sni=www.kernel.org&fp=firefox&sid=a5e3f092&pbk=Gpdne8YtXBkJPh6lUnFJrJWTr6TKV5M4jPu6PmtMcD0#🇲🇩MD-base64
+vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8565?security=reality&encryption=none&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0&headerType=none&fp=chrome&type=tcp&sni=www.mozilla.org&sid=82721ffd#🇲🇩MD-configs
+vless://ca416814-a49f-4994-8558-b0475df6b217@194.110.247.29:443?fp=firefox&pbk=vpiV7ukvAQVCWcc5GDc9nhn0H1xedFeKmMXFEDChJiY&security=reality&serviceName=grpc&sid=0d7fa202&sni=www.aviasales.com&type=grpc#🇲🇩MD-configs
 vless://148917bd-0b37-42b8-98f4-aa94ca73e75a@45.142.212.191:443?security=reality&encryption=none&pbk=tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=travel.yandex.ru&sid=24c4#🇲🇩MD-mix
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@103.35.189.107:8880/?type=grpc&encryption=none&flow=#🇲🇩MD-tv2rayrr
 vless://15d114ee-c814-47c7-bd12-fab0c7a0128e@94.232.247.117:8880/?type=grpc&encryption=none&flow=#🇲🇩MD-tv2rayrr
