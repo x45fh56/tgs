@@ -1,2 +1,1 @@
-trojan://b6d1846b54144bab928b65abea9e6e16@panel.jeprost.ir:2097?fp=chrome&pbk=9iN1Ontpn1AO02bWXZI_jiz1cKny96WvXP40XIPdKD4&security=reality&sid=eefead4ae76096&sni=dl.google.com&spx=%2F9324b3642f4f11c#Domain-persianvpnhub
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.151.162:22222?encryption=none&security=none&type=tcp#🇫🇷FR-persianvpnhub
+vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=19253fae84102271&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY#🇨🇭CH-persianvpnhub

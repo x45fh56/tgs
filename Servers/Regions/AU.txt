@@ -1,1 +1,2 @@
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?encryption=none&fp=&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&security=reality&serviceName=6b8f273de0a8&sid=93dc5bd3c245edc3&sni=00a70eg.il1.safetunn.shop&type=grpc#🇦🇺AU-oneclickvpnkeys
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#🇦🇺AU-v2raynplus
