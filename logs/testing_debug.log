@@ -1,96 +1,96 @@
-2026-12-06 18:49:11,547-INFO-MainThread- Fetching configs from: https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt
-2026-12-06 18:49:11,739-ERROR-MainThread- Scraping error for https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt: 404 Client Error: Not Found for url: https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt
-2026-12-06 18:49:11,740-INFO-MainThread- Fetching configs from: https://openproxylist.com/v2ray/rawlist/text
-2026-12-06 18:49:11,850-ERROR-MainThread- Scraping error for https://openproxylist.com/v2ray/rawlist/text: 403 Client Error: Forbidden for url: https://openproxylist.com/v2ray/rawlist/text
-2026-12-06 18:49:11,851-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
-2026-12-06 18:49:12,056-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt
-2026-12-06 18:49:12,124-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt
-2026-12-06 18:49:12,163-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/cloudflare-base64.txt
-2026-12-06 18:49:12,186-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix
-2026-12-06 18:49:12,326-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt
-2026-12-06 18:49:12,349-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
-2026-12-06 18:49:12,403-INFO-MainThread- Fetching configs from: https://t.me/s/BrilliantGift
-2026-12-06 18:49:12,825-INFO-MainThread- Found 0 potential configs in https://t.me/s/BrilliantGift
-2026-12-06 18:49:13,836-INFO-MainThread- Fetching configs from: https://t.me/s/ConfigX2ray
-2026-12-06 18:49:14,308-INFO-MainThread- Found 9 potential configs in https://t.me/s/ConfigX2ray
-2026-12-06 18:49:14,310-INFO-MainThread- Fetching configs from: https://t.me/s/ConfiingPro
-2026-12-06 18:49:14,725-INFO-MainThread- Found 0 potential configs in https://t.me/s/ConfiingPro
-2026-12-06 18:49:14,726-INFO-MainThread- Fetching configs from: https://t.me/s/Do1rcci
-2026-12-06 18:49:15,063-INFO-MainThread- Found 0 potential configs in https://t.me/s/Do1rcci
-2026-12-06 18:49:15,065-INFO-MainThread- Fetching configs from: https://t.me/s/FreakConfig
-2026-12-06 18:49:15,524-INFO-MainThread- Found 32 potential configs in https://t.me/s/FreakConfig
-2026-12-06 18:49:15,528-INFO-MainThread- Fetching configs from: https://t.me/s/Maznet
-2026-12-06 18:49:16,067-INFO-MainThread- Found 6 potential configs in https://t.me/s/Maznet
-2026-12-06 18:49:16,069-INFO-MainThread- Fetching configs from: https://t.me/s/NetAccount
-2026-12-06 18:49:16,529-INFO-MainThread- Found 0 potential configs in https://t.me/s/NetAccount
-2026-12-06 18:49:16,531-INFO-MainThread- Fetching configs from: https://t.me/s/NetShot1
-2026-12-06 18:49:16,984-INFO-MainThread- Found 9 potential configs in https://t.me/s/NetShot1
-2026-12-06 18:49:16,986-INFO-MainThread- Fetching configs from: https://t.me/s/ParsiNetFree
-2026-12-06 18:49:17,346-INFO-MainThread- Found 0 potential configs in https://t.me/s/ParsiNetFree
-2026-12-06 18:49:17,347-INFO-MainThread- Fetching configs from: https://t.me/s/SNI_SPOOFINGconfig
-2026-12-06 18:49:17,762-INFO-MainThread- Found 0 potential configs in https://t.me/s/SNI_SPOOFINGconfig
-2026-12-06 18:49:17,763-INFO-MainThread- Fetching configs from: https://t.me/s/SparrK_VPN
-2026-12-06 18:49:18,211-INFO-MainThread- Found 27 potential configs in https://t.me/s/SparrK_VPN
-2026-12-06 18:49:19,216-INFO-MainThread- Fetching configs from: https://t.me/s/TheVPNMethod
-2026-12-06 18:49:19,682-INFO-MainThread- Found 0 potential configs in https://t.me/s/TheVPNMethod
-2026-12-06 18:49:19,683-INFO-MainThread- Fetching configs from: https://t.me/s/artemisvpn1
-2026-12-06 18:49:20,477-INFO-MainThread- Found 6 potential configs in https://t.me/s/artemisvpn1
-2026-12-06 18:49:20,480-INFO-MainThread- Fetching configs from: https://t.me/s/byiroh
-2026-12-06 18:49:20,988-INFO-MainThread- Found 0 potential configs in https://t.me/s/byiroh
-2026-12-06 18:49:20,989-INFO-MainThread- Fetching configs from: https://t.me/s/dingyue_center
-2026-12-06 18:49:21,519-INFO-MainThread- Found 7 potential configs in https://t.me/s/dingyue_center
-2026-12-06 18:49:21,522-INFO-MainThread- Fetching configs from: https://t.me/s/freevpnchina
-2026-12-06 18:49:24,008-INFO-MainThread- Found 337 potential configs in https://t.me/s/freevpnchina
-2026-12-06 18:49:24,036-INFO-MainThread- Fetching configs from: https://t.me/s/new_mtproxi2
-2026-12-06 18:49:24,458-INFO-MainThread- Found 45 potential configs in https://t.me/s/new_mtproxi2
-2026-12-06 18:49:24,463-INFO-MainThread- Fetching configs from: https://t.me/s/oliver_soul
-2026-12-06 18:49:24,805-INFO-MainThread- Found 0 potential configs in https://t.me/s/oliver_soul
-2026-12-06 18:49:24,806-INFO-MainThread- Fetching configs from: https://t.me/s/oneclickvpnkeys
-2026-12-06 18:49:25,324-INFO-MainThread- Found 81 potential configs in https://t.me/s/oneclickvpnkeys
-2026-12-06 18:49:25,332-INFO-MainThread- Fetching configs from: https://t.me/s/persianvpnhub
-2026-12-06 18:49:25,745-INFO-MainThread- Found 1 potential configs in https://t.me/s/persianvpnhub
-2026-12-06 18:49:25,747-INFO-MainThread- Fetching configs from: https://t.me/s/pro_exi
-2026-12-06 18:49:26,203-INFO-MainThread- Found 0 potential configs in https://t.me/s/pro_exi
-2026-12-06 18:49:27,207-INFO-MainThread- Fetching configs from: https://t.me/s/pythash
-2026-12-06 18:49:27,768-INFO-MainThread- Found 0 potential configs in https://t.me/s/pythash
-2026-12-06 18:49:27,769-INFO-MainThread- Fetching configs from: https://t.me/s/saministamm
-2026-12-06 18:49:28,167-INFO-MainThread- Found 0 potential configs in https://t.me/s/saministamm
-2026-12-06 18:49:28,168-INFO-MainThread- Fetching configs from: https://t.me/s/tv2rayrr
-2026-12-06 18:49:28,626-INFO-MainThread- Found 85 potential configs in https://t.me/s/tv2rayrr
-2026-12-06 18:49:28,635-INFO-MainThread- Fetching configs from: https://t.me/s/v2cnf
-2026-12-06 18:49:29,202-INFO-MainThread- Found 140 potential configs in https://t.me/s/v2cnf
-2026-12-06 18:49:29,216-INFO-MainThread- Fetching configs from: https://t.me/s/v2ray_extractor
-2026-12-06 18:49:29,853-INFO-MainThread- Found 202 potential configs in https://t.me/s/v2ray_extractor
-2026-12-06 18:49:29,867-INFO-MainThread- Fetching configs from: https://t.me/s/v2raynplus
-2026-12-06 18:49:30,453-INFO-MainThread- Found 475 potential configs in https://t.me/s/v2raynplus
-2026-12-06 18:49:30,491-INFO-MainThread- Fetching configs from: https://t.me/s/v2roay
-2026-12-06 18:49:31,065-INFO-MainThread- Found 407 potential configs in https://t.me/s/v2roay
-2026-12-06 18:49:31,085-INFO-MainThread- Fetching configs from: https://t.me/s/v2to_nadi
-2026-12-06 18:49:31,502-INFO-MainThread- Found 0 potential configs in https://t.me/s/v2to_nadi
-2026-12-06 18:49:31,503-INFO-MainThread- Fetching configs from: https://t.me/s/vpn_m2s
-2026-12-06 18:49:31,922-INFO-MainThread- Found 10 potential configs in https://t.me/s/vpn_m2s
-2026-12-06 18:49:31,924-INFO-MainThread- Fetching configs from: https://t.me/s/vpnbaz
-2026-12-06 18:49:32,370-INFO-MainThread- Found 12 potential configs in https://t.me/s/vpnbaz
-2026-12-06 18:49:33,377-INFO-MainThread- Fetching configs from: https://t.me/s/vpntrt
-2026-12-06 18:49:35,732-INFO-MainThread- Found 567 potential configs in https://t.me/s/vpntrt
-2026-12-06 18:49:35,770-INFO-MainThread- Fetching configs from: https://t.me/s/wbnet
-2026-12-06 18:49:36,287-INFO-MainThread- Found 0 potential configs in https://t.me/s/wbnet
-2026-12-06 18:49:36,288-INFO-MainThread- Fetching configs from: https://t.me/s/whitedns
-2026-12-06 18:49:36,903-INFO-MainThread- Found 0 potential configs in https://t.me/s/whitedns
-2026-12-06 18:49:36,905-INFO-MainThread- Fetching configs from: https://t.me/s/xixv2ray
-2026-12-06 18:49:37,334-INFO-MainThread- Found 0 potential configs in https://t.me/s/xixv2ray
-2026-12-06 18:49:37,599-INFO-MainThread- Dedup: 1612 سرور تکراری حذف شد (4275 -> 2663)
-2026-12-06 18:49:37,985-INFO-MainThread- Extracted 5 clean IP(s) from latest post of https://t.me/s/cfipsf
-2026-12-06 18:49:38,243-INFO-MainThread- Patt main: 0 links (0 address) -> Servers/Merged/patt_main.txt
-2026-12-06 18:49:38,268-INFO-MainThread- Patt all: 6355 links (5 addresses) -> Servers/Merged/patt_all.txt
-2026-12-06 18:49:38,279-INFO-MainThread- Patt per-IP: 5 file(s) -> Servers/Merged/PerIpsMatt
-2026-12-06 18:49:38,279-INFO-MainThread- Patt edition done: servers=2663, skipped=1392, addresses=5
-2026-12-06 18:49:38,499-INFO-MainThread- Patt categorization done -> Servers/Merged/Categorized_Patt
-2026-12-06 18:49:39,555-INFO-MainThread- Edge subscription: 72 سرور از https://edge-af850d66.pages.dev/ffb1c6be-384e-4cee-b6cf-6643be0eb9f1/sub استخراج شد
-2026-12-06 18:49:39,556-INFO-MainThread- Rate limit: صبر 28.4 ثانیه قبل از درخواست بعدی به https://t.me/s/cfipsf
-2026-12-06 18:50:08,377-INFO-MainThread- Extracted 5 clean IP(s) from latest post of https://t.me/s/cfipsf
-2026-12-06 18:50:08,392-INFO-MainThread- Edge main: 0 links (0 address) -> Servers/Merged/edge_main.txt
-2026-12-06 18:50:08,392-INFO-MainThread- Edge all: 180 links (5 addresses) -> Servers/Merged/edge_all.txt
-2026-12-06 18:50:08,393-INFO-MainThread- Edge per-IP: 5 file(s) -> Servers/Merged/PerIpsEdge
-2026-12-06 18:50:08,393-INFO-MainThread- Edge edition done: servers=72, skipped=36, addresses=5
-2026-12-06 18:50:08,404-INFO-MainThread- Edge categorization done -> Servers/Merged/Categorized_Edge
+2026-12-07 23:56:54,676-INFO-MainThread- Fetching configs from: https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt
+2026-12-07 23:56:54,853-ERROR-MainThread- Scraping error for https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt: 404 Client Error: Not Found for url: https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt
+2026-12-07 23:56:54,854-INFO-MainThread- Fetching configs from: https://openproxylist.com/v2ray/rawlist/text
+2026-12-07 23:56:54,958-ERROR-MainThread- Scraping error for https://openproxylist.com/v2ray/rawlist/text: 403 Client Error: Forbidden for url: https://openproxylist.com/v2ray/rawlist/text
+2026-12-07 23:56:54,959-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
+2026-12-07 23:56:55,305-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt
+2026-12-07 23:56:55,556-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt
+2026-12-07 23:56:55,762-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/cloudflare-base64.txt
+2026-12-07 23:56:55,988-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix
+2026-12-07 23:56:56,148-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt
+2026-12-07 23:56:56,366-INFO-MainThread- Fetching configs from: https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
+2026-12-07 23:56:56,538-INFO-MainThread- Fetching configs from: https://t.me/s/BrilliantGift
+2026-12-07 23:56:57,177-INFO-MainThread- Found 0 potential configs in https://t.me/s/BrilliantGift
+2026-12-07 23:56:58,188-INFO-MainThread- Fetching configs from: https://t.me/s/ConfigX2ray
+2026-12-07 23:56:58,798-INFO-MainThread- Found 14 potential configs in https://t.me/s/ConfigX2ray
+2026-12-07 23:56:58,800-INFO-MainThread- Fetching configs from: https://t.me/s/ConfiingPro
+2026-12-07 23:56:59,467-INFO-MainThread- Found 0 potential configs in https://t.me/s/ConfiingPro
+2026-12-07 23:56:59,468-INFO-MainThread- Fetching configs from: https://t.me/s/Do1rcci
+2026-12-07 23:56:59,956-INFO-MainThread- Found 0 potential configs in https://t.me/s/Do1rcci
+2026-12-07 23:56:59,957-INFO-MainThread- Fetching configs from: https://t.me/s/FreakConfig
+2026-12-07 23:57:00,639-INFO-MainThread- Found 31 potential configs in https://t.me/s/FreakConfig
+2026-12-07 23:57:00,642-INFO-MainThread- Fetching configs from: https://t.me/s/Maznet
+2026-12-07 23:57:01,274-INFO-MainThread- Found 6 potential configs in https://t.me/s/Maznet
+2026-12-07 23:57:01,276-INFO-MainThread- Fetching configs from: https://t.me/s/NetAccount
+2026-12-07 23:57:01,974-INFO-MainThread- Found 0 potential configs in https://t.me/s/NetAccount
+2026-12-07 23:57:01,975-INFO-MainThread- Fetching configs from: https://t.me/s/NetShot1
+2026-12-07 23:57:02,560-INFO-MainThread- Found 9 potential configs in https://t.me/s/NetShot1
+2026-12-07 23:57:02,562-INFO-MainThread- Fetching configs from: https://t.me/s/ParsiNetFree
+2026-12-07 23:57:03,105-INFO-MainThread- Found 0 potential configs in https://t.me/s/ParsiNetFree
+2026-12-07 23:57:03,106-INFO-MainThread- Fetching configs from: https://t.me/s/SNI_SPOOFINGconfig
+2026-12-07 23:57:03,687-INFO-MainThread- Found 0 potential configs in https://t.me/s/SNI_SPOOFINGconfig
+2026-12-07 23:57:03,688-INFO-MainThread- Fetching configs from: https://t.me/s/SparrK_VPN
+2026-12-07 23:57:04,372-INFO-MainThread- Found 27 potential configs in https://t.me/s/SparrK_VPN
+2026-12-07 23:57:05,376-INFO-MainThread- Fetching configs from: https://t.me/s/TheVPNMethod
+2026-12-07 23:57:05,988-INFO-MainThread- Found 0 potential configs in https://t.me/s/TheVPNMethod
+2026-12-07 23:57:05,989-INFO-MainThread- Fetching configs from: https://t.me/s/artemisvpn1
+2026-12-07 23:57:07,301-INFO-MainThread- Found 8 potential configs in https://t.me/s/artemisvpn1
+2026-12-07 23:57:07,304-INFO-MainThread- Fetching configs from: https://t.me/s/byiroh
+2026-12-07 23:57:07,939-INFO-MainThread- Found 0 potential configs in https://t.me/s/byiroh
+2026-12-07 23:57:07,940-INFO-MainThread- Fetching configs from: https://t.me/s/dingyue_center
+2026-12-07 23:57:08,559-INFO-MainThread- Found 7 potential configs in https://t.me/s/dingyue_center
+2026-12-07 23:57:08,561-INFO-MainThread- Fetching configs from: https://t.me/s/freevpnchina
+2026-12-07 23:57:10,709-INFO-MainThread- Found 380 potential configs in https://t.me/s/freevpnchina
+2026-12-07 23:57:10,730-INFO-MainThread- Fetching configs from: https://t.me/s/new_mtproxi2
+2026-12-07 23:57:11,477-INFO-MainThread- Found 45 potential configs in https://t.me/s/new_mtproxi2
+2026-12-07 23:57:11,481-INFO-MainThread- Fetching configs from: https://t.me/s/oliver_soul
+2026-12-07 23:57:12,001-INFO-MainThread- Found 0 potential configs in https://t.me/s/oliver_soul
+2026-12-07 23:57:12,002-INFO-MainThread- Fetching configs from: https://t.me/s/oneclickvpnkeys
+2026-12-07 23:57:12,774-INFO-MainThread- Found 91 potential configs in https://t.me/s/oneclickvpnkeys
+2026-12-07 23:57:12,780-INFO-MainThread- Fetching configs from: https://t.me/s/persianvpnhub
+2026-12-07 23:57:13,387-INFO-MainThread- Found 18 potential configs in https://t.me/s/persianvpnhub
+2026-12-07 23:57:13,390-INFO-MainThread- Fetching configs from: https://t.me/s/pro_exi
+2026-12-07 23:57:14,117-INFO-MainThread- Found 0 potential configs in https://t.me/s/pro_exi
+2026-12-07 23:57:15,121-INFO-MainThread- Fetching configs from: https://t.me/s/pythash
+2026-12-07 23:57:15,858-INFO-MainThread- Found 0 potential configs in https://t.me/s/pythash
+2026-12-07 23:57:15,859-INFO-MainThread- Fetching configs from: https://t.me/s/saministamm
+2026-12-07 23:57:16,551-INFO-MainThread- Found 0 potential configs in https://t.me/s/saministamm
+2026-12-07 23:57:16,552-INFO-MainThread- Fetching configs from: https://t.me/s/tv2rayrr
+2026-12-07 23:57:17,229-INFO-MainThread- Found 85 potential configs in https://t.me/s/tv2rayrr
+2026-12-07 23:57:17,235-INFO-MainThread- Fetching configs from: https://t.me/s/v2cnf
+2026-12-07 23:57:18,134-INFO-MainThread- Found 149 potential configs in https://t.me/s/v2cnf
+2026-12-07 23:57:18,144-INFO-MainThread- Fetching configs from: https://t.me/s/v2ray_extractor
+2026-12-07 23:57:18,830-INFO-MainThread- Found 202 potential configs in https://t.me/s/v2ray_extractor
+2026-12-07 23:57:18,841-INFO-MainThread- Fetching configs from: https://t.me/s/v2raynplus
+2026-12-07 23:57:19,922-INFO-MainThread- Found 416 potential configs in https://t.me/s/v2raynplus
+2026-12-07 23:57:19,943-INFO-MainThread- Fetching configs from: https://t.me/s/v2roay
+2026-12-07 23:57:20,922-INFO-MainThread- Found 549 potential configs in https://t.me/s/v2roay
+2026-12-07 23:57:20,941-INFO-MainThread- Fetching configs from: https://t.me/s/v2to_nadi
+2026-12-07 23:57:21,604-INFO-MainThread- Found 0 potential configs in https://t.me/s/v2to_nadi
+2026-12-07 23:57:21,605-INFO-MainThread- Fetching configs from: https://t.me/s/vpn_m2s
+2026-12-07 23:57:22,235-INFO-MainThread- Found 10 potential configs in https://t.me/s/vpn_m2s
+2026-12-07 23:57:22,237-INFO-MainThread- Fetching configs from: https://t.me/s/vpnbaz
+2026-12-07 23:57:22,841-INFO-MainThread- Found 6 potential configs in https://t.me/s/vpnbaz
+2026-12-07 23:57:23,847-INFO-MainThread- Fetching configs from: https://t.me/s/vpntrt
+2026-12-07 23:57:27,633-INFO-MainThread- Found 620 potential configs in https://t.me/s/vpntrt
+2026-12-07 23:57:27,663-INFO-MainThread- Fetching configs from: https://t.me/s/wbnet
+2026-12-07 23:57:28,401-INFO-MainThread- Found 0 potential configs in https://t.me/s/wbnet
+2026-12-07 23:57:28,402-INFO-MainThread- Fetching configs from: https://t.me/s/whitedns
+2026-12-07 23:57:29,256-INFO-MainThread- Found 0 potential configs in https://t.me/s/whitedns
+2026-12-07 23:57:29,257-INFO-MainThread- Fetching configs from: https://t.me/s/xixv2ray
+2026-12-07 23:57:29,778-INFO-MainThread- Found 0 potential configs in https://t.me/s/xixv2ray
+2026-12-07 23:57:29,996-INFO-MainThread- Dedup: 1752 سرور تکراری حذف شد (4665 -> 2913)
+2026-12-07 23:57:30,530-INFO-MainThread- Extracted 5 clean IP(s) from latest post of https://t.me/s/cfipsf
+2026-12-07 23:57:30,708-INFO-MainThread- Patt main: 0 links (0 address) -> Servers/Merged/patt_main.txt
+2026-12-07 23:57:30,731-INFO-MainThread- Patt all: 6070 links (5 addresses) -> Servers/Merged/patt_all.txt
+2026-12-07 23:57:30,740-INFO-MainThread- Patt per-IP: 5 file(s) -> Servers/Merged/PerIpsMatt
+2026-12-07 23:57:30,740-INFO-MainThread- Patt edition done: servers=2913, skipped=1699, addresses=5
+2026-12-07 23:57:30,899-INFO-MainThread- Patt categorization done -> Servers/Merged/Categorized_Patt
+2026-12-07 23:57:31,538-INFO-MainThread- Edge subscription: 72 سرور از https://edge-af850d66.pages.dev/ffb1c6be-384e-4cee-b6cf-6643be0eb9f1/sub استخراج شد
+2026-12-07 23:57:31,539-INFO-MainThread- Rate limit: صبر 29.0 ثانیه قبل از درخواست بعدی به https://t.me/s/cfipsf
+2026-12-07 23:58:01,092-INFO-MainThread- Extracted 5 clean IP(s) from latest post of https://t.me/s/cfipsf
+2026-12-07 23:58:01,103-INFO-MainThread- Edge main: 0 links (0 address) -> Servers/Merged/edge_main.txt
+2026-12-07 23:58:01,103-INFO-MainThread- Edge all: 180 links (5 addresses) -> Servers/Merged/edge_all.txt
+2026-12-07 23:58:01,104-INFO-MainThread- Edge per-IP: 5 file(s) -> Servers/Merged/PerIpsEdge
+2026-12-07 23:58:01,104-INFO-MainThread- Edge edition done: servers=72, skipped=36, addresses=5
+2026-12-07 23:58:01,112-INFO-MainThread- Edge categorization done -> Servers/Merged/Categorized_Edge
