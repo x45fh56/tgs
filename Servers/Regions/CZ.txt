@@ -1,11 +1,14 @@
+vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.133.93.227:9543/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&fp=chrome&security=reality&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#🇨🇿CZ-configs
 vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#🇨🇿CZ-configs
+vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@95.182.89.112:443?flow=xtls-rprx-vision&fp=firefox&pbk=kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24&security=reality&sid=29455a3a790acbd0&sni=mcus.67resserv67.info&type=tcp#🇨🇿CZ-configs
+vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.133.93.227:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#🇨🇿CZ-configs
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@194.87.138.206:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&sni=kz4.nfnpx.online#🇨🇿CZ-configs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#🇨🇿CZ-configs
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#🇨🇿CZ-proxy_configs_tested
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.86.51.18:19999#🇨🇿CZ-proxy_configs_tested
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.51.18:19999#🇨🇿CZ-base64
 vless://8e6104da-f178-49ea-b559-1fd69562baae@194.58.222.21:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=se-7ee2de0e.sishka.network&fp=firefox&pbk=uYiZWRgbowvS9uOhVZTe0FBS1pLzA3QMyQ_NfDh4_h8&sid=023d4c88fb030f39&type=tcp&headerType=none#🇨🇿CZ-SparrK_VPN
+vless://7b102311-43fd-4e8f-877e-8090623c101d@195.133.65.232:443?encryption=none&security=tls&sni=vp58.cc.cd&type=ws&host=vp58.cc.cd&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%2B%40VPNine1#🇨🇿CZ-freevpnchina
 vless://bbfd1f68-ec64-452f-8404-9e2bcf1df951@95.85.230.35:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=mJ-0fJDvKp0rhuyUvs1bw4RasRRM-BEOAl9iAZ8gXy0&security=reality&sni=de.oblaco.bet&type=tcp#🇨🇿CZ-v2ray_extractor
 hysteria2://OD6gGbGU9a@195.133.24.124:443/?sni=hys26.wba-pn.ru#🇨🇿CZ-v2ray_extractor
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#🇨🇿CZ-v2roay
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.86.51.18:19999#🇨🇿CZ-v2roay
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#🇨🇿CZ-vpntrt

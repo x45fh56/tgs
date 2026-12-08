@@ -1,10 +1,2 @@
 vless://27b1488b-770e-41cf-806a-3d6ca6ab7189@www.visa.com:2053?security=tls&type=ws&path=%2Fvless-argo%3Fed%3D2560&host=126.twperfect.com&sni=126.twperfect.com&fp=firefox&encryption=none#Domain-cloudflare-base64
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=res.plumstatic.com&fp=chrome#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=audio.plumstatic.com&fp=chrome#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=blob.plumstatic.com&fp=chrome#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=dl.plumstatic.com&fp=chrome#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=files.plumstatic.com&fp=chrome&encryption=none#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=files2.plumstatic.com&fp=chrome#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=s3.plumstatic.com&fp=chrome#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=static.plumstatic.com&fp=chrome#Domain-cloudflare-base64
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@upload.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=upload.plumstatic.com&fp=chrome&encryption=none#Domain-cloudflare-base64
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggfCBAV2hpdGVETlMgfCBVUzQ2OXw1NDNLQi9zfEROU09LfEdQVOKBui1VUyIsImFkZCI6IjE2Mi4xNTkuMTQwLjI0NSIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6InRscyIsImFscG4iOiIiLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInBhdGgiOiIvbE1uc1pVTjQvIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6In0=#🏳️-cloudflare-base64
