@@ -1,6 +1,8 @@
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443/?type=grpc&encryption=none&flow=&serviceName=6b8f273de0a8&sni=00a70eg.il1.safetunn.shop&security=reality&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&sid=93dc5bd3c245edc3#🇦🇺AU-configs
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&path=%2f&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#🇦🇺AU-proxy_configs_tested
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=805c0et.il1.safetunn.shop&fp=firefox&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&sid=f29a40c384d08fe7&type=tcp&headerType=none#🇦🇺AU-freevpnchina
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?encryption=none&security=reality&sni=00a70eg.il1.safetunn.shop&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&sid=93dc5bd3c245edc3&type=grpc&authority=&serviceName=6b8f273de0a8&mode=gun#🇦🇺AU-freevpnchina
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?security=reality&type=grpc&mode=gun&serviceName=6b8f273de0a8&packetEncoding=none&sni=00a70eg.il1.safetunn.shop&fp=firefox&sid=93dc5bd3c245edc3&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI#🇦🇺AU-freevpnchina
 hysteria2://8b1faf91-b14b-49fb-8b48-5e836d1969ce@192.9.179.140:51000?insecure=1&sni=cn.cremedelamer.com#🇦🇺AU-freevpnchina
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?encryption=none&fp=&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&security=reality&serviceName=6b8f273de0a8&sid=93dc5bd3c245edc3&sni=00a70eg.il1.safetunn.shop&type=grpc#🇦🇺AU-oneclickvpnkeys
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&path=%2f&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#🇦🇺AU-v2roay
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&path=%2f&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#🇦🇺AU-vpntrt

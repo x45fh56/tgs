@@ -1,3 +1,7 @@
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#🇹🇼TW-proxy_configs_tested
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#🇹🇼TW-v2roay
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#🇹🇼TW-vpntrt
+vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=vless-grpc-reality&allowInsecure=0&sni=lesnoy-cherdak.duckdns.org#🇹🇼TW-configs
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=t.me&path=%2f&allow_insecure=1#🇹🇼TW-proxy_configs_tested
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=160.187.100.109&path=%2f&allow_insecure=1#🇹🇼TW-proxy_configs_tested
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=160.187.100.109&path=%2f&allow_insecure=1#🇹🇼TW-v2roay
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=t.me&path=%2f&allow_insecure=1#🇹🇼TW-v2roay
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=t.me&path=%2f&allow_insecure=1#🇹🇼TW-vpntrt
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=160.187.100.109&path=%2f&allow_insecure=1#🇹🇼TW-vpntrt
