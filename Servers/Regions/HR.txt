@@ -1,12 +1,10 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#🇭🇷HR-configs
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇭🇷HR-configs
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#🇭🇷HR-configs
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇭🇷HR-configs
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#🇭🇷HR-configs
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#🇭🇷HR-configs
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?alpn=h2&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#🇭🇷HR-configs
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#🇭🇷HR-configs
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇭🇷HR-V2RAY_RAW
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇭🇷HR-V2RAY_RAW
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&type=grpc&mode=gun&serviceName=mobile.api.Event&packetEncoding=xudp&alpn=h2&sni=cloud-3ijg.sagereef.org&fp=firefox&encryption=none#🇭🇷HR-freevpnchina
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&type=grpc&mode=gun&serviceName=mobile.api.Event&packetEncoding=xudp&alpn=h2&sni=pages-q2dd.sagereef.org&fp=firefox&encryption=none#🇭🇷HR-freevpnchina
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#🇭🇷HR-oneclickvpnkeys
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?alpn=h2&encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#🇭🇷HR-oneclickvpnkeys
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇭🇷HR-v2roay
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇭🇷HR-v2roay

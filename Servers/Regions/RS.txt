@@ -1,6 +1,8 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#🇷🇸RS-configs
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#🇷🇸RS-configs
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#🇷🇸RS-configs
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#🇷🇸RS-configs
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#🇷🇸RS-configs
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇷🇸RS-V2RAY_RAW
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#🇷🇸RS-oneclickvpnkeys
 vless://96eb0aac-b747-4f3c-8c30-d2ff7ec7415c@38.180.17.232:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=google.com&fp=chrome&security=reality&pbk=h_qOyi3Y79o7yw9WaMZY1CxtDlu4f6F1bIxqYTH11R4&sid=3e#🇷🇸RS-tv2rayrr
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#🇷🇸RS-v2roay
