@@ -6,6 +6,7 @@ ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjd
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.252.125.160:443?#🇮🇪IE-artemisvpn1
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.240.190.51:443?#🇮🇪IE-artemisvpn1
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.1.129:443?#🇮🇪IE-artemisvpn1
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.154.184.35:443?#🇮🇪IE-artemisvpn1
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.194.198.81:443?#🇮🇪IE-artemisvpn1
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.217.56.31:443?#🇮🇪IE-artemisvpn1
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.125.99:443?#🇩🇪DE-artemisvpn1
@@ -18,12 +19,12 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443?#�
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@leviko-de5977.shopingggg.ir:443?#Domain-artemisvpn1
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@145.79.177.201:8388?#🇩🇪DE-artemisvpn1
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?encryption=none&security=tls&sni=wccfu-ru-79dc.my-fade.cloud&fp=chrome&type=tcp&headerType=none#🇬🇧GB-artemisvpn1
-vless://1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2@179.254.166.3:443?encryption=none&security=tls&sni=graphregion.cleanfoodshop.org&fp=firefox&type=grpc&authority=&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&mode=gun#🇺🇸US-artemisvpn1
 vless://711f4f96-8eef-49d8-bbd0-f27681f457ef@sabzipolo.jafarghasemivip.ir:8080?encryption=none&security=tls&fp=chrome&type=ws&path=%2F#Domain-artemisvpn1
 vless://711f4f96-8eef-49d8-bbd0-f27681f457ef@sabzipolo.jafarghasemivip.ir:8080?encryption=none&security=tls&sni=sabzipolo.jafarghasemivip.ir&fp=chrome&alpn=h2%2Chttp%2F1.1%2Ch3&type=ws&path=%2F#Domain-artemisvpn1
 vless://711f4f96-8eef-49d8-bbd0-f27681f457ef@sabzipolo.jafarghasemivip.ir:8080?encryption=none&security=tls&sni=sabzipolo.jafarghasemivip.ir&fp=chrome&type=ws&path=%2F#Domain-artemisvpn1
 vless://711f4f96-8eef-49d8-bbd0-f27681f457ef@sabzipolo.jafarghasemivip.ir:8080?encryption=none&security=tls&sni=sabzipolo.jafarghasemivip.ir&type=ws&path=%2F#Domain-artemisvpn1
 vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?encryption=none&security=tls&sni=slotsecondary.cleanfoodshop.org&fp=chrome&type=grpc&authority=&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&mode=gun#🇺🇸US-artemisvpn1
+vless://a8f26491-1297-40b8-bbec-8d2213fca049@de132.tcpnet.fun:443?encryption=none&security=tls&sni=de132.tcpnet.fun&type=ws&host=de132.tcpnet.fun&path=%2Fshop%2Fcheckout%2Fmerge#Domain-artemisvpn1
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?encryption=none&security=tls&sni=voucherportal.cleanfoodshop.org&type=grpc&authority=&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&mode=gun#🇺🇸US-artemisvpn1
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?encryption=none&security=tls&sni=voucherportal.cleanfoodshop.org&fp=chrome&type=ws&path=%2Fmedia%2Fws%2F#Domain-artemisvpn1
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@voucherportal.cleanfoodshop.org:443?encryption=none&security=tls&sni=voucherportal.cleanfoodshop.org&type=ws&path=%2Fmedia%2Fws%2F#Domain-artemisvpn1
@@ -32,7 +33,6 @@ vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?encryption=none&s
 vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?encryption=none&security=tls&sni=rankbackoff.cleanfoodshop.org&type=grpc&authority=&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&mode=gun#🇺🇸US-artemisvpn1
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&alpn=http%2F1.1&type=grpc#🇸🇨SC-artemisvpn1
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&fp=chrome&alpn=http%2F1.1&type=grpc#🇸🇨SC-artemisvpn1
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&fp=chrome&type=grpc#🇸🇨SC-artemisvpn1
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&fp=edge&alpn=http%2F1.1&type=grpc#🇸🇨SC-artemisvpn1
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#🇫🇮FI-artemisvpn1
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&fp=chrome&type=tcp&headerType=none#🇫🇮FI-artemisvpn1
