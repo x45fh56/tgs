@@ -1,1 +1,1 @@
-vless://a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0@passgertuntls04.passershopir9803.top:443?security=tls&type=ws&path=%2Fvr1027&host=passgerdir02.passershopir9803.top&sni=passgerdir02.passershopir9803.top&fp=firefox#Domain-cloudflare-base64
+vless://b1092c37-4b88-4659-a8a1-9fe996f0f304@104.19.222.91:2096?security=tls&type=ws&path=%2Fassets%2Fv2%2Fsync&host=c1.arvnovin.cv&alpn=http%2F1.1&sni=c1.arvnovin.cv&fp=chrome&encryption=none#🏳️-cloudflare-base64

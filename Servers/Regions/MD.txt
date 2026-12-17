@@ -1,4 +1,6 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&fp=firefox&sni=feeds-k8uw.sagereef.org&serviceName=mobile.api.Event&encryption=none#🇲🇩MD-mix
 vless://15d114ee-c814-47c7-bd12-fab0c7a0128e@94.232.247.117:8880/?type=grpc&encryption=none&flow=#🇲🇩MD-tv2rayrr
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@103.35.189.107:8880/?type=grpc&encryption=none&flow=#🇲🇩MD-tv2rayrr
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@185.153.197.5:989#🇲🇩MD-tv2rayrr
+vless://faa5dfc2-5a94-43ca-9c76-fb94aeecb5a4@80.66.79.170:14443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ru.nepulsed.org&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8&type=tcp&fp=firefox#🇲🇩MD-wbnet
+vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?security=reality&encryption=none&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&headerType=none&type=tcp&sni=90ac46t.msk1.safetunn.shop&sid=ec25ece1e3a2ca63#🇲🇩MD-wbnet
+vless://faa5dfc2-5a94-43ca-9c76-fb94aeecb5a4@80.66.79.170:14443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ru.nepulsed.org&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8&type=tcp&fp=ios#🇲🇩MD-wbnet
