@@ -1,1 +1,2 @@
-vless://b1092c37-4b88-4659-a8a1-9fe996f0f304@104.19.222.91:2096?security=tls&type=ws&path=%2Fassets%2Fv2%2Fsync&host=c1.arvnovin.cv&alpn=http%2F1.1&sni=c1.arvnovin.cv&fp=chrome&encryption=none#🏳️-cloudflare-base64
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome&encryption=none#🏳️-cloudflare-base64
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&sni=site.check-looks.space&fp=qq&encryption=none#🏳️-cloudflare-base64
