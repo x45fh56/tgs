@@ -1,0 +1,1 @@
+vless://4859c235-2530-4062-9a0b-ea859cbbf861@181.36.229.212:443?sni=1.proxy2.us.ci.&type=ws&host=1.proxy2.us.ci.&path=/?ed=2560fp=chrome&security=tls#🇩🇴DO-artemisvpn1
