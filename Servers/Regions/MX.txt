@@ -1,7 +1,6 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.231.18:19999#🇲🇽MX-configs
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.231.18:19999#🇲🇽MX-base64
-trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=tlshello-0-len&insecure=0&host=www.pleadcourt.org&fp=unsafe&type=ws&allowInsecure=0&sni=www.pleadcourt.org#🇲🇽MX-artemisvpn1
-trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=tlshello-0-len&insecure=0&host=www.volumerOot.coM.&fp=unsafe&type=ws&allowInsecure=0&sni=wWw.Volumeroot.cOm.#🇲🇽MX-artemisvpn1
-trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&fm=tlshello-0-len&insecure=0&host=www.volumeroot.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.volumeroot.com#🇲🇽MX-artemisvpn1
-trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=tlshello-0-len&insecure=0&host=www.volumeroot.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.volumeroot.com#🇲🇽MX-artemisvpn1
-trojan://humanity@131.196.254.151:443?path=%2Fassignment&security=tls&fm=tlshello-0-len&insecure=0&host=www.volumerOot.coM.&fp=unsafe&type=ws&allowInsecure=0&sni=wWw.Volumeroot.cOm.#🇲🇽MX-artemisvpn1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.231.18:19999#🇲🇽MX-v2raynplus
+vless://4c642cae-1a6d-4e51-a1c3-fa5892437aa3@216.238.92.231:443/?type=ws&encryption=none&flow=&host=5465765525.ccfly.tech&path=%2F&security=tls&sni=5465765525.ccfly.tech#🇲🇽MX-wbnet
+ss://4c642cae-1a6d-4e51-a1c3-fa5892437aa3@216.238.92.231:443/?type=ws&encryption=none&flow=&host=5465765525.ccfly.tech&path=%2F&security=tls&sni=5465765525.ccfly.tech#🇲🇽MX-wbnet
+ss://YWVzLTEyOC1nY206Nmg4eGlpRVpqL0gvWmJ0ekNIUnJOeDVxVTgwSUpGcVM%3D@82.27.100.120:18777#🇲🇽MX-wbnet
