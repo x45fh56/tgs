@@ -1,4 +1,5 @@
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=&encryption=none&type=xhttp#🇧🇾BY-configs
 vless://5a79e057-fede-45e5-b96f-edd9ef2f9875@80.94.235.195:443?security=reality&encryption=none&pbk=sW3CsvZmSaLMjCxmzxD9SzFBfr8LUdRkWTq6L8xyfTo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=by-01.hidy.dev&sid=691e1a776ced4c0b#🇧🇾BY-v2raynplus
-vless://49621f3d38004f5faff2f5c7d836564b@134.17.17.236:8443?encryption=none&type=xhttp&path=%2Fx&security=reality&sni=yandex.by&pbk=SZwtfh2ve6sssKjeddg8-4EFuNqZo7rJKqSM9niM1jU&sid=aabbccdd&fp=random#🇧🇾BY-wbnet
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&security=&encryption=none&type=xhttp#🇧🇾BY-wbnet
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplbGhYQUFLSlB2NERoaDczYnVsUXp0@134.17.17.188:38729/?outline=1#🇧🇾BY-wbnet
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpPTUg5N0k3bVJOQmNVdWdLczJhOE9n@134.17.17.36:26349/?outline=1#🇧🇾BY-wbnet

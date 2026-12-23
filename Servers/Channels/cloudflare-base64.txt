@@ -1,2 +1,2 @@
-vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.99.137:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&sni=abibas.nl.eu.org&fp=chrome#🏳️-cloudflare-base64
-vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?security=tls&type=ws&path=%2F&host=freenettunneling.sahanwickraramasinghe.tech&alpn=http%2F1.1&sni=freenettunneling.sahanwickraramasinghe.tech&fp=360&encryption=none#🏳️-cloudflare-base64
+vless://4574ff5c-01b6-4eb2-a32a-aaaef69a3d62@172.66.40.229:2096?security=tls&type=ws&path=%2F&host=freenettunneling.sahanwickraramasinghe.tech&alpn=http%2F1.1&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome#🏳️-cloudflare-base64
+vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?security=tls&type=ws&path=%2F&host=freenettunneling.sahanwickraramasinghe.tech&alpn=http%2F1.1&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome#🏳️-cloudflare-base64
