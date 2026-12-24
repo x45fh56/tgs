@@ -1,2 +1,1 @@
-vless://4574ff5c-01b6-4eb2-a32a-aaaef69a3d62@172.66.40.229:2096?security=tls&type=ws&path=%2F&host=freenettunneling.sahanwickraramasinghe.tech&alpn=http%2F1.1&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome#🏳️-cloudflare-base64
-vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?security=tls&type=ws&path=%2F&host=freenettunneling.sahanwickraramasinghe.tech&alpn=http%2F1.1&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome#🏳️-cloudflare-base64
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&sni=site.check-looks.space&fp=edge#🏳️-cloudflare-base64
