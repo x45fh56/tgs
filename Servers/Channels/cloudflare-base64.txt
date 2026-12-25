@@ -1,1 +1,3 @@
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&sni=site.check-looks.space&fp=edge#🏳️-cloudflare-base64
+vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.98.0:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&sni=abibas.nl.eu.org&fp=chrome#🏳️-cloudflare-base64
+vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.99.0:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&alpn=http%2F1.1&sni=abibas.nl.eu.org&fp=chrome#🏳️-cloudflare-base64
+vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@188.114.99.137:443?security=tls&type=ws&path=%2Fl33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org&sni=abibas.nl.eu.org&fp=chrome#🏳️-cloudflare-base64

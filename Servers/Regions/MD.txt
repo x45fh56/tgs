@@ -1,4 +1,5 @@
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@194.102.105.69:443?flow=xtls-rprx-vision&fp=firefox&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&security=reality&sni=md01.importmsk.org#🇲🇩MD-configs
+vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:7443?security=reality&encryption=none&pbk=PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pilot.shtora-vpn.com&sid=49ca80eadf19f50d#🇲🇩MD-proxy_configs_tested
 vless://df0680ca-e43c-498d-ed86-8e196eedd012@103.35.189.107:8880/?type=grpc&encryption=none&flow=#🇲🇩MD-tv2rayrr
 vless://15d114ee-c814-47c7-bd12-fab0c7a0128e@94.232.247.117:8880/?type=grpc&encryption=none&flow=#🇲🇩MD-tv2rayrr
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@185.153.197.5:989#🇲🇩MD-tv2rayrr
+vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:7443?security=reality&encryption=none&pbk=PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pilot.shtora-vpn.com&sid=49ca80eadf19f50d#🇲🇩MD-v2roay
