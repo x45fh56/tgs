@@ -1,3 +1,0 @@
-trojan://،#Domain-wbnet
-vless://،#Domain-wbnet
-vmess://،#🏳️-wbnet
