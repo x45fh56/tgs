@@ -1,8 +1,12 @@
 hysteria2://083417772bc618cd61f0cca23dd91680@167.179.34.31:55443?insecure=1&sni=gorbachev-new-th.kvnfreetest.uk#🇨🇳CN-proxy_configs_tested
 hysteria2://6f7a8009ecf6a12e10d03f9d88493c89@167.179.34.13:55443?insecure=1&sni=gorbachev-th.kvnfreetest.uk#🇨🇳CN-proxy_configs_tested
-ss://YWVzLTI1Ni1nY206NWQxZmNiZWUtYmE2Mi00ZjFlLThiN2QtNDYzYjc4OGE1MmE5@120.241.239.87:16008#🇨🇳CN-tv2rayrr
+vmess://eyJ2IjoiMiIsInBzIjoiR0IgVk1FU1MtMDIgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTIwLjQ4LjEzMy4xNjIiLCJwb3J0IjoxMDA4NiwiaWQiOiI0NGU0YjE3NC1mYzNkLTQ0ZGEtOTRjNS00ZWYxMmRkZWRkMzMiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIvIiwidGxzIjoibm9uZSIsInNuaSI6IiJ9#🇨🇳CN-freevpnchina
+vmess://eyJ2IjoiMiIsInBzIjoiQ04gLSB6aHVoYWkudWsiLCJhZGQiOiIxMjAuNDguMTMzLjE2MiIsInBvcnQiOjEwMDg2LCJpZCI6IjQ0ZTRiMTc0LWZjM2QtNDRkYS05NGM1LTRlZjEyZGRlZGQzMyIsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6Ii8iLCJ0bHMiOiJub25lIiwic25pIjoiIn0=#🇨🇳CN-freevpnchina
 ss://YWVzLTI1Ni1nY206OGRkYzBhNDctOWE3Zi00MWUxLWFkZjctZjYzMjIyNzZjMWNh@120.241.239.79:23001#🇨🇳CN-tv2rayrr
-hysteria2://083417772bc618cd61f0cca23dd91680@167.179.34.31:55443/?insecure=1&sni=gorbachev-new-th.kvnfreetest.uk#🇨🇳CN-v2ray_extractor
+ss://YWVzLTI1Ni1nY206NWQxZmNiZWUtYmE2Mi00ZjFlLThiN2QtNDYzYjc4OGE1MmE5@120.241.239.87:16008#🇨🇳CN-tv2rayrr
 hysteria2://6f7a8009ecf6a12e10d03f9d88493c89@167.179.34.13:55443/?insecure=1&sni=gorbachev-th.kvnfreetest.uk#🇨🇳CN-v2ray_extractor
-hysteria2://083417772bc618cd61f0cca23dd91680@167.179.34.31:55443?insecure=1&sni=gorbachev-new-th.kvnfreetest.uk#🇨🇳CN-v2roay
+hysteria2://083417772bc618cd61f0cca23dd91680@167.179.34.31:55443/?insecure=1&sni=gorbachev-new-th.kvnfreetest.uk#🇨🇳CN-v2ray_extractor
+trojan://15d2732f-8431-5ecb-a461-948f75a6b041@122.9.212.100:3110?security=tls&insecure=0&host=--v2rayNplus--v2rayNplus--v2rayNplus--v2rayNplus--&headerType=none&type=tcp&allowInsecure=0&sni=bua01.bbprovm.com#🇨🇳CN-v2raynplus
+trojan://15d2732f-8431-5ecb-a461-948f75a6b041@122.9.212.100:3110?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=bua01.bbprovm.com#🇨🇳CN-v2raynplus
 hysteria2://6f7a8009ecf6a12e10d03f9d88493c89@167.179.34.13:55443?insecure=1&sni=gorbachev-th.kvnfreetest.uk#🇨🇳CN-v2roay
+hysteria2://083417772bc618cd61f0cca23dd91680@167.179.34.31:55443?insecure=1&sni=gorbachev-new-th.kvnfreetest.uk#🇨🇳CN-v2roay
