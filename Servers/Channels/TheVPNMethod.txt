@@ -1,0 +1,1 @@
+vless://9aba0477-e6bf-4eac-80aa-34600bda63fb@Free.TheVPNMethod.com:8087?security=reality&encryption=none&pbk=7YBnzMzfJqc6fC8sN6Zz_6GphTDpJGv3GufKhyHwYFE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=1eb4b6ba#Domain-TheVPNMethod
