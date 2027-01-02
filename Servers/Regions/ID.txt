@@ -1,4 +1,2 @@
-vless://ca89d559-5459-4bce-8ace-dd46bc72c7e7@103.77.106.197:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE&security=reality&sid=d89f9c220834f97d&sni=www.ubuntu.com&type=tcp#🇮🇩ID-configs
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org&path=%2f#🇮🇩ID-proxy_configs_tested
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org#🇮🇩ID-base64
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org&path=%2f#🇮🇩ID-v2roay

@@ -1,3 +1,1 @@
 ss://2022-blake3-chacha20-poly1305:WMSC2Nq0GUL1TuMM%2B548SQOxkX3l%2F2fvTSdihjaemJA%3D@54.171.74.179:443#🇮🇪IE-Maznet
-vless://57d52736-888b-4139-a3d5-9b6d7c91c030@143.246.136.252:8999?security=reality&encryption=none&pbk=dx7cY0aeosAvz0hzRR9DrAtAiKAuMH44KRBSufYYMmk&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=992a171518f6f60e#🇺🇸US-Maznet
-vless://57d52736-888b-4139-a3d5-9b6d7c91c030@62.238.39.20:8999?security=reality&encryption=none&pbk=dx7cY0aeosAvz0hzRR9DrAtAiKAuMH44KRBSufYYMmk&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=992a171518f6f60e#🇫🇮FI-Maznet

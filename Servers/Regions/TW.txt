@@ -1,7 +1,7 @@
-vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@1.165.0.22:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&security=reality&sid=586d97f1697041&sni=fastcdn.hoyoverse.com&type=tcp#🇹🇼TW-configs
 vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed#🇹🇼TW-configs
+vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@1.165.0.22:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg&security=reality&sid=586d97f1697041&sni=fastcdn.hoyoverse.com&type=tcp#🇹🇼TW-configs
 vless://e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93:443?security=reality&flow=xtls-rprx-vision&pbk=uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U&sid=af7c64&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=/#🇹🇼TW-configs
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=off&path=%2f&allow_insecure=1#🇹🇼TW-proxy_configs_tested
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#🇹🇼TW-proxy_configs_tested
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=160.187.100.109&path=%2f&allow_insecure=1#🇹🇼TW-proxy_configs_tested
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=160.187.100.109&path=%2f&allow_insecure=1#🇹🇼TW-v2roay
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=off&path=%2f&allow_insecure=1#🇹🇼TW-v2roay
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#🇹🇼TW-v2roay

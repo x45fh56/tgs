@@ -1,5 +1,1 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@45.87.175.197:8080#🇱🇹LT-tv2rayrr
-vless://a9516e9e-dda7-42d0-8e6d-0ec3f0a514d5@193.111.124.139:443?security=reality&encryption=none&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=media.receptnik.com&sid=b76dcf9e1183fe1b#🇱🇹LT-v2cnf
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.110:443?path=%2F0616f2d729aa&security=reality&encryption=none&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&fp=firefox&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d#🇱🇹LT-v2raynplus
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&fp=firefox&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28#🇱🇹LT-v2raynplus
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.139:443?path=%2F0616f2d729aa&security=reality&encryption=none&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&fp=firefox&type=xhttp&sni=fc82dfx.nl8.h1clayd.click&sid=7b2b1a14a6e0630d#🇱🇹LT-v2raynplus
